@@ -118,7 +118,9 @@ section.banner{
   position: relative;
   overflow: hidden;
   padding: 180px 0 200px 0;
-  background: #b85ade;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(255, 255, 255, 0.14), transparent 28rem),
+    linear-gradient(135deg, #172ccb 0%, #b85ade 55%, #df2bb4 100%);
 }
 
 section.banner .contents{
@@ -132,6 +134,7 @@ section.banner .contents .head-title{
   line-height: 60px;
   margin-bottom: 10px;
   font-family: 'Arvo', serif;
+  text-shadow: 0 2px 18px rgba(23, 44, 203, 0.18);
 }
 
 section.banner .contents p{

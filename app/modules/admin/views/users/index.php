@@ -118,7 +118,7 @@
                   </div>
                   <div class="col-md-2">
                     <input type="hidden" class="form-control" value="customRates[__serviceID__][rate_id]">
-                    <input type="number" class="form-control" value="customRates[__serviceID__][price]">
+                    <input type="number" class="form-control" value="" placeholder="0">
                   </div>
                   <div class="col-md-1">
                     <button class="btn btn-secondary btn-remove-item" type="button"><i class="fe fe-trash-2"></i></button>
