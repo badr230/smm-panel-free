@@ -52,7 +52,7 @@ if (!function_exists('group_by_criteria')) {
  * @return array
  */
 if (!function_exists('array_sort_by_new_key')) {
-    function array_sort_by_new_key($array = [], $new_key)
+    function array_sort_by_new_key($array = [], $new_key = null)
     {
         $result = [];
         if (is_array($array) && $array) {

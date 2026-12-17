@@ -381,7 +381,7 @@ if (!function_exists('show_item_sort')) {
  * @author Seji2906
  */
 if (!function_exists('show_filter_status_button')) {
-    function show_filter_status_button($controller_name, $items_status_button = "", $params)
+    function show_filter_status_button($controller_name, $items_status_button = "", $params = null)
     {
         $xhtml = null;
         $config_status       = app_config('config')['status'];
@@ -597,7 +597,7 @@ if (!function_exists('show_view_ticket_button_group')) {
  * @return html button group in Ticket View
  */
 if (!function_exists('show_items_sort_by_category')) {
-    function show_items_sort_by_category($controller_name, $items = [], $params)
+    function show_items_sort_by_category($controller_name, $items = [], $params = null)
     {
         $xhtml = null;
         $link = admin_url($controller_name);
